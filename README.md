@@ -1,16 +1,29 @@
-## Hi there 👋
+# Hi, I'm Mochamad Rival Maurizky 👋
 
-<!--
-**Rivthon/Rivthon** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## System Developer | IT Application Support
 
-Here are some ideas to get you started:
+Information Technology professional with 6+ years of experience in:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Web Application Development
+- Academic Information Systems
+- Learning Management Systems (LMS)
+- Human Resource Systems (HRIS/HRS)
+- Digital Library Systems
+- Internal Quality Assurance Systems (UPMI)
+- IT Infrastructure & Networking
+
+### Tech Stack
+
+- PHP
+- Laravel
+- CodeIgniter
+- MySQL
+- JavaScript
+- Tailwind CSS
+- Linux Server
+- Windows Server
+- REST API
+
+### Connect With Me
+mrivalmaurizky@gmail.com
+LinkedIn: linkedin.com/in/mochamad-rival-maurizky
